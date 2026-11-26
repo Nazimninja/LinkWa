@@ -483,8 +483,8 @@ function openInLinkGen(text) {
   try {
     lang = localStorage.getItem('linkwa_user_lang') || 'en';
   } catch (e) {}
-  const targetPath = lang === 'es' ? '/es/' : (lang === 'pt' ? '/pt/' : '/');
-  window.open(targetPath + '?msg=' + encoded, '_blank');
+  const langParam = (lang && lang !== 'en') ? '&lang=' + encodeURIComponent(lang) : '';
+  window.location.href = '/?msg=' + encoded + langParam;
 }
 
 function renderTemplates() {
