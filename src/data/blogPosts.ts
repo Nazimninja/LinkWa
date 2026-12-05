@@ -16,6 +16,51 @@ export const authorInfo = {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'whatsapp-marketing-christmas-new-year-sales',
+    title: 'WhatsApp Marketing for Christmas & New Year Sales: The 2026 Holiday Playbook',
+    excerpt: 'Festive click-to-chat links, QR codes for gift shoppers, a December message calendar and ready-to-use holiday templates for small businesses.',
+    tag: 'Seasonal',
+    readTime: '7 min read',
+    date: 'Dec 5, 2026',
+    author: authorInfo.name
+  },
+  {
+    slug: 'fake-whatsapp-link-scams-how-to-spot',
+    title: 'Fake WhatsApp Links & QR Code Scams: How to Spot Them and Protect Your Customers',
+    excerpt: 'How to check a WhatsApp link in five seconds, the most common link and QR scams, and how businesses can make their real links easy to trust.',
+    tag: 'Security',
+    readTime: '6 min read',
+    date: 'Dec 5, 2026',
+    author: authorInfo.name
+  },
+  {
+    slug: 'get-business-recommended-chatgpt-ai-search-whatsapp',
+    title: 'How to Get Your Business Recommended by ChatGPT & AI Search — and Turn It Into WhatsApp Leads',
+    excerpt: 'Practical GEO steps to get cited by ChatGPT, Gemini and Perplexity, plus how to convert AI search visitors with a one-tap WhatsApp chat.',
+    tag: 'AI Search',
+    readTime: '8 min read',
+    date: 'Dec 5, 2026',
+    author: authorInfo.name
+  },
+  {
+    slug: 'whatsapp-lead-response-time-speed-to-lead',
+    title: 'Speed to Lead on WhatsApp: How to Reply Faster and Close More Sales',
+    excerpt: 'Cut your WhatsApp response time with pre-filled messages, qualifying greetings, quick replies, labels and number rotation — without more staff.',
+    tag: 'Sales',
+    readTime: '6 min read',
+    date: 'Dec 5, 2026',
+    author: authorInfo.name
+  },
+  {
+    slug: 'whatsapp-qr-code-events-trade-shows',
+    title: 'WhatsApp QR Codes for Events, Expos & Trade Shows: Capture Leads Without Business Cards',
+    excerpt: 'Where to place QR codes at your booth, which pre-filled message to use, print sizes that scan, and a 24-hour follow-up plan.',
+    tag: 'Events',
+    readTime: '6 min read',
+    date: 'Dec 5, 2026',
+    author: authorInfo.name
+  },
+  {
     slug: 'whatsapp-message-yourself-link-guide',
     title: 'How to Message Yourself on WhatsApp: Create a Personal Chat Link (2026 Guide)',
     excerpt: 'Turn WhatsApp into your personal cloud notebook and file transfer bridge. Step-by-step tutorial on creating a one-click link to message your own number.',

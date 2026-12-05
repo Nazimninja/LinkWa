@@ -1,0 +1,153 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  title="How to Get Your Business Recommended by ChatGPT & AI Search (and Turn It Into WhatsApp Leads) | LinkWA"
+  description="Customers now ask ChatGPT, Gemini and Perplexity which local business to contact. Learn the practical steps to get cited by AI search and give those visitors a one-tap WhatsApp contact."
+  canonical="https://linkwa.in/blog/get-business-recommended-chatgpt-ai-search-whatsapp/"
+>
+
+<script type="application/ld+json" is:inline>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to Get Your Business Recommended by ChatGPT & AI Search (and Turn It Into WhatsApp Leads)",
+      "datePublished": "2026-12-05",
+      "author": { "@type": "Person", "name": "Nazim · Social Ninja's", "url": "https://linkwa.in/about" },
+      "publisher": { "@type": "Organization", "name": "LinkWA", "url": "https://linkwa.in" },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://linkwa.in/blog/get-business-recommended-chatgpt-ai-search-whatsapp/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Generative Engine Optimization (GEO)?",
+          "acceptedAnswer": { "@type": "Answer", "text": "GEO is the practice of making your website easy for AI assistants such as ChatGPT, Gemini, Claude and Perplexity to understand, trust and cite when they answer user questions." }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I let AI crawlers access my website?",
+          "acceptedAnswer": { "@type": "Answer", "text": "If you want to be recommended in AI answers, allow the major AI crawlers (for example GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and Google-Extended) in robots.txt. Blocking them makes it harder for those assistants to cite you." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why add a WhatsApp link for AI search visitors?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Visitors arriving from an AI answer have already been told you are a good fit. A one-tap WhatsApp link with a pre-filled message lets them contact you immediately instead of hunting for a form." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<article class="article-wrap">
+  <div class="article-hero">
+    <div class="container">
+      <div class="article-tag">Growth · AI Search &amp; GEO</div>
+      <h1>How to Get Your Business Recommended by ChatGPT &amp; AI Search — and Turn It Into WhatsApp Leads</h1>
+      <div class="article-meta">
+        <span>By <a href="/about" style="color:inherit;text-decoration:underline;">Nazim · Social Ninja's</a></span><span>·</span><span>Dec 5, 2026</span><span>·</span><span>8 min read</span>
+      </div>
+      <p class="article-intro">"Best dentist near me that takes WhatsApp bookings?" More and more customers type questions like this into ChatGPT, Gemini or Perplexity instead of Google. The assistant picks a few businesses and links to them. This guide shows how to become one of those picks — and how to make sure those visitors start a conversation instead of bouncing.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="prose">
+
+      <div class="callout">
+        <strong>📈 From our own data:</strong> ChatGPT is LinkWA's largest external referral source. The steps below are the ones we use on this site.
+      </div>
+
+      <h2>How AI assistants choose which businesses to mention</h2>
+      <p>AI search tools read the web (through their own crawlers and search partners), then summarize what they find. They favor sources that are:</p>
+      <ul>
+        <li><strong>Crawlable:</strong> the assistant's bot is allowed to read the page.</li>
+        <li><strong>Clear:</strong> the page states plainly who you are, what you do, where, and for whom.</li>
+        <li><strong>Consistent:</strong> your name, address, phone and services match across your website, Google Business Profile and directories.</li>
+        <li><strong>Corroborated:</strong> other sites, reviews and articles mention you.</li>
+      </ul>
+
+      <h2>Step 1: Let AI crawlers in</h2>
+      <p>Check your <code>robots.txt</code>. If it blocks everything except Googlebot, AI assistants can't read your site. A typical permissive setup:</p>
+      <pre><code>User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /</code></pre>
+
+      <h2>Step 2: Write answer-shaped pages</h2>
+      <p>AI assistants answer questions, so write pages that answer questions. For each service, include:</p>
+      <ul>
+        <li>A one-sentence summary at the top ("We are a family dental clinic in Andheri West offering same-day appointments via WhatsApp").</li>
+        <li>Prices or price ranges, opening hours and service area.</li>
+        <li>An FAQ section with the real questions customers ask you on the phone.</li>
+      </ul>
+
+      <h2>Step 3: Add structured data</h2>
+      <p>Schema markup (<code>LocalBusiness</code>, <code>Product</code>, <code>FAQPage</code>) turns your page into clean facts a machine can quote. Include your WhatsApp link in the <code>contactPoint</code> or <code>sameAs</code> field so the assistant knows how customers can reach you.</p>
+
+      <h2>Step 4: Publish an llms.txt file</h2>
+      <p>An <code>llms.txt</code> file at your site root is a short, plain-text summary of your business written for AI agents: what you offer, key pages and how to contact you. It's quick to write and gives assistants a reliable cheat-sheet. See <a href="/llms.txt">LinkWA's own llms.txt</a> as an example.</p>
+
+      <h2>Step 5: Be consistent everywhere else</h2>
+      <p>Assistants cross-check. Make sure your Google Business Profile, Instagram, Facebook, JustDial / Yelp listings and website all show the same name, phone number and WhatsApp link. Our <a href="/blog/whatsapp-link-local-seo-google-maps/">local SEO + Google Maps guide</a> walks through it.</p>
+
+      <h2>Step 6: Convert the visit with a one-tap WhatsApp chat</h2>
+      <p>A visitor arriving from an AI answer is already warm — the assistant just recommended you. Don't make them fill in a five-field form. Give them a prominent WhatsApp button with a pre-filled message that names the source:</p>
+      <pre><code>https://wa.me/919876543210?text=Hi%2C%20ChatGPT%20recommended%20you%20%E2%80%94%20are%20you%20free%20this%20week%3F</code></pre>
+      <p>That pre-filled text also tells you how many leads AI search sends you — no analytics setup needed. Build it in seconds with <a href="/">LinkWA</a> or add a floating button with our <a href="/blog/whatsapp-link-website-widget/">website widget guide</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What is Generative Engine Optimization (GEO)?</h3>
+      <p>GEO means making your website easy for AI assistants to understand, trust and cite in their answers.</p>
+      <h3>Does GEO replace SEO?</h3>
+      <p>No. Most of it overlaps with good SEO: crawlable pages, clear content, structured data and consistent business information. GEO adds AI-specific steps like allowing AI crawlers and publishing llms.txt.</p>
+      <h3>How long until AI assistants mention my business?</h3>
+      <p>It varies by assistant and how often it refreshes its index. Make the changes, keep your information consistent, and check by asking the assistants directly every few weeks.</p>
+
+    </div>
+
+    <div class="article-cta">
+      <h3>Turn AI Search Visitors Into WhatsApp Chats</h3>
+      <p>Create a click-to-chat link with a pre-filled "found you on ChatGPT" message. Free, no sign-up.</p>
+      <a href="/" class="article-cta-btn">Generate Free WhatsApp Link →</a>
+    </div>
+
+    <div class="article-nav">
+      <a href="/blog" class="back-link">← All articles</a>
+    </div>
+  </div>
+</article>
+
+</Base>
+
+<style>
+.article-wrap { padding-bottom: 5rem; }
+.article-hero { background: linear-gradient(180deg, var(--gll) 0%, var(--bg) 100%); padding: 4rem 0 2.5rem; border-bottom: 1px solid var(--bd); margin-bottom: 2.5rem; }
+.article-tag { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gm); margin-bottom: 10px; }
+.article-hero h1 { font-family: var(--font-display); font-size: clamp(24px,4vw,38px); font-weight: 700; letter-spacing: -1px; line-height: 1.15; margin-bottom: 12px; max-width: 760px; }
+.article-meta { font-size: 13px; color: var(--ink3); display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1.25rem; }
+.article-intro { font-size: 16.5px; color: var(--ink2); line-height: 1.7; max-width: 680px; }
+.article-cta { background: linear-gradient(135deg, var(--gd), var(--gm)); border-radius: 16px; padding: 2rem; margin-top: 3rem; text-align: center; }
+.article-cta h3 { font-family: var(--font-display); font-size: 20px; font-weight: 700; color: #fff; margin-bottom: 6px; }
+.article-cta p { color: rgba(255,255,255,0.75); font-size: 14px; margin-bottom: 1.25rem; }
+.article-cta-btn { background: #fff; color: var(--gd); padding: 11px 24px; border-radius: 10px; font-weight: 600; font-size: 14px; text-decoration: none; display: inline-block; font-family: var(--font-display); }
+.article-nav { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--bd); }
+.back-link { font-size: 14px; color: var(--ink3); text-decoration: none; font-weight: 500; }
+.back-link:hover { color: var(--gm); }
+.prose pre { white-space: pre-wrap; word-break: break-word; }
+</style>
